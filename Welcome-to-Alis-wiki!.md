@@ -6,7 +6,5 @@
 [![](https://github.com/pabllopf/Alis/blob/main/docs/resources/buttons/Download_Green.png)](https://github.com/pabllopf/alis/releases/latest)
 [![](https://github.com/pabllopf/Alis/blob/main/docs/resources/buttons/ReadMore_Red.png)](https://pabllopf.github.io/Alis/index.html)
 
-
 [![](https://github.com/pabllopf/Alis/blob/main/docs/resources/banner/Alis_Banner_970x250.png)](https://pabllopf.github.io/Alis/index.html)
-# Alis Framework
-> Develop the video games of your dreams.
+
