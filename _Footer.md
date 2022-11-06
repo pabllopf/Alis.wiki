@@ -1,1 +1,1 @@
-open
+This a example of footer.
