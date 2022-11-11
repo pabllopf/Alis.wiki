@@ -1,12 +1,11 @@
-# Alis
-
-[![](docs/resources/banner/Alis_Banner_970x250.png)](https://pabllopf.github.io/Alis/index.html)
+[![](docs/resources/images/Alis_Banner_970x250.png)](https://pabllopf.github.io/Alis/index.html)
 
 [![Platform](https://shields.io/badge/Platform-Windows%20%7C%20OSX%20%7C%20Linux%20%7C%20IOS%20%7C%20Android-blue)]()
 [![Release](https://img.shields.io/github/release/pabllopf/alis.svg)](https://github.com/pabllopf/alis/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL%20v3.0-blue)](https://github.com/pabllopf/Alis/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/pabllopf/alis/total?color=blue)]()
 [![Web](https://img.shields.io/website?down_color=red&down_message=failed&up_color=blue&up_message=active&url=https%3A%2F%2Fpabllopf.github.io%2FAlis%2F)](https://pabllopf.github.io/Alis/index.html)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.me/pabllopf)
 <img src="https://visitor-badge.laobi.icu/badge?page_id=pabllopf.alis">
 > Develop the video games of your dreams.
 
@@ -16,7 +15,7 @@
 > and modifications, which include larger works using a licensed work, under the same license. Copyright and license
 > notices must be preserved. Contributors provide an express grant of patent rights.
 
-[![License](docs/resources/license/License.png)](https://github.com/pabllopf/Alis/blob/master/LICENSE)
+[![License](docs/resources/images/License.png)](https://github.com/pabllopf/Alis/blob/master/LICENSE)
 
 [![](https://img.shields.io/badge/Read%20More--blue)](https://github.com/pabllopf/Alis/blob/master/licence.md)
 
