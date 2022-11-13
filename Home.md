@@ -1,4 +1,4 @@
-[![](docs/resources/images/Alis_Banner_970x250.png)](https://pabllopf.github.io/Alis/index.html)
+[![](https://raw.githubusercontent.com/pabllopf/Alis/master/docs/resources/images/Alis_Banner_970x250.png)](https://pabllopf.github.io/Alis/index.html)
 
 [![Platform](https://shields.io/badge/Platform-Windows%20%7C%20OSX%20%7C%20Linux%20%7C%20IOS%20%7C%20Android-blue)]()
 [![Release](https://img.shields.io/github/release/pabllopf/alis.svg)](https://github.com/pabllopf/alis/releases/latest)
@@ -15,7 +15,7 @@
 > and modifications, which include larger works using a licensed work, under the same license. Copyright and license
 > notices must be preserved. Contributors provide an express grant of patent rights.
 
-[![License](docs/resources/images/License.png)](https://github.com/pabllopf/Alis/blob/master/LICENSE)
+[![License](https://raw.githubusercontent.com/pabllopf/Alis/master/docs/resources/images/License.png)](https://github.com/pabllopf/Alis/blob/master/LICENSE)
 
 [![](https://img.shields.io/badge/Read%20More--blue)](https://github.com/pabllopf/Alis/blob/master/licence.md)
 
@@ -125,6 +125,13 @@ socio-economic status, nationality, personal appearance, race, religion, or sexu
             <br />
             <sub><b>Carlos</b></sub>
         </a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/roseralmenar">
+            <img src="https://avatars.githubusercontent.com/u/118014440?v=4" width="75;" alt="roseralmenar"/>
+            <br />
+            <sub><b>Roser Almenar</b></sub>
+        </a>
     </td></tr>
 </table>
 <!-- readme: collaborators -end -->
@@ -189,6 +196,13 @@ socio-economic status, nationality, personal appearance, race, religion, or sexu
             <img src="https://avatars.githubusercontent.com/u/43152062?v=4" width="75;" alt="RaulLozanoPonce"/>
             <br />
             <sub><b>Raúl Lozano Ponce</b></sub>
+        </a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/roseralmenar">
+            <img src="https://avatars.githubusercontent.com/u/118014440?v=4" width="75;" alt="roseralmenar"/>
+            <br />
+            <sub><b>Roser Almenar</b></sub>
         </a>
     </td>
     <td align="center">
